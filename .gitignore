@@ -1,0 +1,55 @@
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+
+# Python virtual environments
+venv/
+.venv/
+ENV/
+env/
+
+# Node modules (for any JS/TS parts)
+node_modules/
+
+# Build and distribution
+dist/
+build/
+target/
+*.egg-info/
+
+# Testing and coverage
+.coverage
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.tox/
+*.log
+test-output.log
+test_config_loader_output.log
+
+# Logs and temporary files
+logs/
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Data and output files
+data/results.json
+data/*/output*
+data/*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific - score.json is round metadata, not project
+score.json

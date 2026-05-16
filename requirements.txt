@@ -1,0 +1,12 @@
+# Core dependencies
+opencv-python>=4.5.0
+Pillow>=9.0.0
+pytesseract>=0.3.0
+PyYAML>=6.0
+tqdm>=4.0.0
+
+# Development dependencies
+pytest>=7.0.0
+pytest-cov>=4.0.0
+ruff>=0.1.0
+black>=23.0.0

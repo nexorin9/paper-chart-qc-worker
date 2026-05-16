@@ -1,0 +1,6 @@
+chart_id,expected_count
+normal_chart_a,10
+normal_chart_b,10
+missing_chart_c,10
+blurry_chart_d,10
+tamper_chart_e,10
